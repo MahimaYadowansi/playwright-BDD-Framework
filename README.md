@@ -109,14 +109,3 @@ This runs all `.feature` files under `features/`, using the step definitions und
 2. **Add a Page Object** under `src/pages/` for the screen you're interacting with (keeps selectors out of step definitions).
 3. **Implement the steps** under `src/steps/` — each Gherkin line (`Given`/`When`/`Then`) maps to a function that uses the page object.
 
-## Answering your question
-
-> is `npm install -D @cucumber/cucumber typescript ts-node @types/node` added?
-
-Yes — it has now been run and all four packages are recorded in `package.json` under `devDependencies`:
-- `@cucumber/cucumber`
-- `typescript` (pinned to `^5.6.0` for ts-node compatibility — see step 3 above)
-- `ts-node`
-- `@types/node`
-
-The framework was then scaffolded (config files, folders, hooks, a page object, and a sample feature/step pair) and verified by running `npm test`, which passes end-to-end against a real browser.
